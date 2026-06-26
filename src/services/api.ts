@@ -1,6 +1,5 @@
-// ⚠️ REEMPLAZA ESTA IP por la Dirección IPv4 real de tu computadora (la que te dio ipconfig)
-// Esto permite que el celular físico o emulador se conecte de inmediato por tu red Wi-Fi
-export const API_URL = 'http://192.168.18.12:3000/api';
+// ⚠️ Para emulador de Android usa '10.0.2.2'. Para celular físico usa tu IP real (192.168.18.6)
+export const API_URL = 'http://192.168.18.6:3000/api';
 
 // Cliente de Peticiones HTTP genérico usando fetch nativo de JavaScript
 export const apiClient = {
